@@ -45,3 +45,7 @@ This project demonstrates practical skills in data cleaning, data analysis, dash
 **Sanika Gaikwad**
 
 **Skills:** Power BI | Excel | SQL | Python | Data Analytics
+
+## 📸 Dashboard Preview
+
+![Diwali Sales Dashboard](Diwali_Sales_Dashboard_Snapshot.png)
